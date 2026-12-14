@@ -1,0 +1,12 @@
+services:
+  jenkins:
+    build: .
+    container_name: jenkins
+    user: root
+    network_mode: host          # UI en :8080; ve la app y el API de kind en localhost
+    restart: unless-stopped
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock   # usa el Docker del host
+volumes:
+  jenkins_home:
