@@ -3,8 +3,8 @@ pipeline {
     options { disableConcurrentBuilds() }
     triggers { pollSCM('* * * * *') }
     environment {
-        APP_REPO = 'https://github.com/TU_USUARIO/virtualtabletop.git'
-        INFRA_REPO = 'https://github.com/TU_USUARIO/vtt-cicd.git'
+        APP_REPO = 'https://github.com/ikebj/virtualtabletop.git'
+        INFRA_REPO = 'https://github.com/ikebj/vtt-cicd.git'
     }
     stages {
         stage('Clonar') {
